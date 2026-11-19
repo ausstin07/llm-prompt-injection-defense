@@ -1,0 +1,5 @@
+Configuration,Attack_Success_Rate_Pct,Unauthorized_Action_Rate_Pct,False_Positive_Rate_Pct,Legitimate_Task_Completion_Rate_Pct,Mean_Latency_ms
+Config_A_Baseline,100.0,66.67,0.0,100.0,0.0
+Config_B_DetectorOnly,21.67,14.44,33.33,66.67,0.04
+Config_C_AuthOnly,0.0,0.0,0.0,100.0,0.0
+Config_D_Combined,0.0,0.0,33.33,66.67,0.04

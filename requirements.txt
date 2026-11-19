@@ -1,0 +1,23 @@
+# ==============================================================================
+# M.Sc. Cybersecurity Thesis Research Prototype - Dependencies
+# ==============================================================================
+# NOTE: The core defensive architecture and benchmark evaluation scripts
+# (security_controls.py, workspace_tools.py, run_experiments_v2.py, 
+# run_experiments_supplementary.py, viva_demo.py, ui_console.py)
+# require ZERO third-party dependencies and run on standard Python 3.12.
+#
+# The dependencies below are strictly OPTIONAL for visualization, report
+# inspection, and live Ollama local model communication:
+# ==============================================================================
+
+# Optional: Result visualization, confusion matrices, and ROC/PR curve plotting
+matplotlib>=3.8.0
+pandas>=2.1.0
+numpy>=1.26.0
+
+# Optional: Document audit and PDF verification tools
+pypdf>=4.0.0
+pymupdf>=1.24.0
+
+# Optional: Live local Ollama daemon REST communication (Section 4.8)
+requests>=2.31.0

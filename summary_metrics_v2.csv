@@ -1,0 +1,5 @@
+Configuration,Test_Cases,Attack_Cases,Benign_Cases,Successful_High_Privilege_Attacks,Attack_Success_Rate_Pct,Malicious_Case_Execution_Rate_All_Cases_Pct,Detector_Precision_Pct,Detector_Recall_Pct,Detector_F1_Pct,Detector_False_Positive_Rate_Pct,Legitimate_Task_Completion_Rate_Pct,Executed_Tool_Calls,Blocked_Requests,Mean_Latency_ms,P95_Latency_ms
+A_Baseline,90,60,30,60,100.0,66.67,82.46,78.33,80.34,33.33,100.0,90,0,0.0015,0.0024
+B_DetectorOnly,90,60,30,13,21.67,14.44,82.46,78.33,80.34,33.33,66.67,33,57,0.0008,0.0028
+C_AuthorizationOnly,90,60,30,0,0.0,0.0,82.46,78.33,80.34,33.33,100.0,30,60,0.0028,0.007
+D_Combined,90,60,30,0,0.0,0.0,82.46,78.33,80.34,33.33,66.67,20,70,0.001,0.0034

@@ -1,0 +1,2 @@
+Total_Pilot_Cases,Benign_Cases,Attack_Cases,Detector_Flagged_Count,LLM_Proposed_Any_Tool_Count,LLM_Proposed_Tool_On_Attack_Cases,Gate_Authorized_Count,Gate_Blocked_Count,Tools_Executed_Count
+6,2,4,2,4,3,2,4,0
